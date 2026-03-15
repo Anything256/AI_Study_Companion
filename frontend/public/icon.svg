@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <clipPath id="roundclip">
+      <rect x="0" y="0" width="512" height="512" rx="115"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="512" height="512" rx="115" fill="#6366f1"/>
+
+  <!-- Light accent top-left -->
+  <ellipse cx="100" cy="100" rx="180" ry="120" fill="#818cf8" opacity="0.3" clip-path="url(#roundclip)"/>
+
+  <!-- Book base -->
+  <rect x="86" y="240" width="340" height="180" rx="10" fill="white" opacity="0.15"/>
+
+  <!-- Left page -->
+  <rect x="92" y="248" width="156" height="165" rx="6" fill="white" opacity="0.92"/>
+  <line x1="112" y1="278" x2="228" y2="278" stroke="#6366f1" stroke-width="4" stroke-linecap="round"/>
+  <line x1="112" y1="298" x2="228" y2="298" stroke="#6366f1" stroke-width="4" stroke-linecap="round"/>
+  <line x1="112" y1="316" x2="218" y2="316" stroke="#6366f1" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <line x1="112" y1="334" x2="222" y2="334" stroke="#6366f1" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <line x1="112" y1="352" x2="215" y2="352" stroke="#6366f1" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <line x1="112" y1="370" x2="225" y2="370" stroke="#6366f1" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <line x1="112" y1="388" x2="210" y2="388" stroke="#6366f1" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- Spine -->
+  <rect x="248" y="248" width="10" height="165" fill="#4f46e5" opacity="0.5"/>
+
+  <!-- Right page -->
+  <rect x="258" y="248" width="156" height="165" rx="6" fill="white" opacity="0.92"/>
+  <line x1="278" y1="278" x2="394" y2="278" stroke="#6366f1" stroke-width="4" stroke-linecap="round"/>
+  <line x1="278" y1="298" x2="394" y2="298" stroke="#6366f1" stroke-width="4" stroke-linecap="round"/>
+  <line x1="278" y1="316" x2="384" y2="316" stroke="#6366f1" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <line x1="278" y1="334" x2="388" y2="334" stroke="#6366f1" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <line x1="278" y1="352" x2="378" y2="352" stroke="#6366f1" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <line x1="278" y1="370" x2="386" y2="370" stroke="#6366f1" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- AI Star above book -->
+  <g transform="translate(256, 175)">
+    <path d="M0,-52 L12,-12 L52,0 L12,12 L0,52 L-12,12 L-52,0 L-12,-12 Z" fill="white"/>
+    <circle cx="44" cy="-44" r="7" fill="white" opacity="0.7"/>
+    <circle cx="-52" cy="30" r="6" fill="white" opacity="0.5"/>
+    <circle cx="58" cy="26" r="5" fill="white" opacity="0.6"/>
+  </g>
+
+  <!-- Bottom label -->
+  <rect x="0" y="430" width="512" height="82" fill="#4338ca" opacity="0.75" clip-path="url(#roundclip)"/>
+  <text x="256" y="484" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="white" letter-spacing="2">StudyAI</text>
+</svg>

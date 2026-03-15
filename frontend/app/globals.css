@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 224 15% 7%;
+  --foreground: 210 20% 96%;
+  --card: 224 15% 10%;
+  --card-foreground: 210 20% 96%;
+  --primary: 231 80% 65%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 215 15% 15%;
+  --secondary-foreground: 210 20% 96%;
+  --muted: 215 15% 15%;
+  --muted-foreground: 218 11% 55%;
+  --accent: 215 15% 18%;
+  --accent-foreground: 210 20% 96%;
+  --destructive: 0 62.8% 50%;
+  --border: 215 15% 15%;
+  --input: 215 15% 15%;
+  --ring: 231 80% 65%;
+  --radius: 0.75rem;
+}
+
+* { border-color: hsl(var(--border)); box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #6366f1, #a855f7, #06b6d4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}

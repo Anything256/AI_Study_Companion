@@ -1,0 +1,34 @@
+# Environment files (NEVER commit these)
+.env
+.env.local
+.env.production
+*.env
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# Prisma
+backend/dist/
+
+# Android
+frontend/android/
+frontend/.gradle/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Firebase
+google-services.json
+firebase-adminsdk*.json
